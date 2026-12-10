@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/khushi93-design/Leetcode/tree/master/1732-find-the-highest-altitude) |
 | [2097-valid-arrangement-of-pairs](https://github.com/khushi93-design/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/khushi93-design/Leetcode/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/khushi93-design/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/khushi93-design/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/khushi93-design/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/khushi93-design/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/khushi93-design/Leetcode/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/khushi93-design/Leetcode/tree/master/0141-linked-list-cycle) |
+| [2295-replace-elements-in-an-array](https://github.com/khushi93-design/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/khushi93-design/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/khushi93-design/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/khushi93-design/Leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/khushi93-design/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/khushi93-design/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Graph Theory
 |  |
